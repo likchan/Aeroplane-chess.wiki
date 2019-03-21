@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+![](https://www.usnews.com/dims4/USNEWS/b8b43c1/2147483647/thumbnail/970x647/quality/85/?url=http%3A%2F%2Fcom-usnews-beam-media.s3.amazonaws.com%2Fe4%2F73%2F02cb3ef54a6eabafd1706e16f778%2F181004-dog-editorial.jpg)Welcome to the Battleship wiki!
