@@ -11,3 +11,18 @@ Aeroplane Chess is a Chinese cross-and-circle board game similar to the western 
 ### **Game Screen and Flow**
 
 ![](https://user-images.githubusercontent.com/48543684/54737403-bbff1e00-4bea-11e9-91f7-8299ed006199.png)
+
+### **Game Play**
+
+1. You have to enter the number of the players to play this game.
+
+2. Each player will required to select the color of the aeroplane which they used within the game.
+
+3. Random player will start the game with random clockwise or anti-clockwise sequence.
+
+4. When the player get a six after throwing the dice, he/she is able to bring one of his/her aeroplane to the map.
+
+5. The game is ended when all aeroplanes of one player has reached the destination in the map.
+
+### **Assets**
+***
