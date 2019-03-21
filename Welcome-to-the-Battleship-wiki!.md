@@ -1,4 +1,4 @@
-**Team** 
+**Teams** ## 
 Game Name : Battleship
 Team member : Obadiah Hii, Albert Tiong, Low Lik Chan 
 
