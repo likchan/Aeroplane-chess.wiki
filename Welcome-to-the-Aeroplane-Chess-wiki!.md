@@ -24,6 +24,8 @@ Aeroplane Chess is a Chinese cross-and-circle board game similar to the western 
 
 5. The game is ended when all aeroplanes of one player has reached the destination in the map.
 
+![](https://cdn.shopify.com/s/files/1/0876/1176/files/htp-ac-Aeroplane-Chess-Board.gif)
+
 ### **Assets**
 
 Images:
